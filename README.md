@@ -8,4 +8,4 @@ There is more to come in phase2 and phase3 , the journey of self growth and cont
 
 DAY 1 
 
-local git connected , updating through vs code 
+local git connected , updating READ ME file  through vs code. 
